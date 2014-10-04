@@ -1,3 +1,3 @@
 Welcome to the Coils WIKI
 
-Beginners Guide
+[Beginners guide](https://github.com/zubairq/coils/wiki/Beginners-Guide)
