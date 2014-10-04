@@ -1,1 +1,3 @@
-Welcome to the coils wiki!
+Welcome to the Coils WIKI
+
+Beginngers Guide
