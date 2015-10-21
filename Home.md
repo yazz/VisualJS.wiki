@@ -1,5 +1,3 @@
-## Clojure on Coils
-***
 ## Building Connected Clients Without Javascript 
 
 * Preface - What is a connected client?
