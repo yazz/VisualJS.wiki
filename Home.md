@@ -3,8 +3,6 @@
 * Introduction
 * So what is Clojure on Coils and who is it for?
 
-### Preface - What is a connected client?
-
 
 ### Introduction
 
