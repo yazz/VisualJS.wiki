@@ -1,5 +1,4 @@
-# Building Connected Clients Without Javascript 
-### Clojure on Coils
+## Clojure on Coils - Building Connected Clients Without Javascript 
 
 * Introduction
 * So what is Clojure on Coils and who is it for?
