@@ -1,22 +1,36 @@
-## Building Connected Clients Without Javascript 
+Yazz Pilot
+Self hosted, drag and drop UI builder for building internal web apps
+Yazz Pilot is a GUI tool for building web apps, and uses JavaScript. It can connect to Rest APIs, Postgres or other enterprise stuff. There is a demo here (Only works on desktops and Chrome right now):
 
-* Introduction
-* So what is Clojure on Coils and who is it for?
-
-
-### Introduction
-
-What is a connected client? A connected client is a device which connects to the world of realtime data from any Connected Client, whether it is a phone, a watch, a web browser, or anything else. But Chris Schmidt of Meteor says it far better than I ever could in this must see video:
-
-https://www.youtube.com/watch?v=8G2SMVIUNNk
-
-In the video Chris Schmidt talks about how the Meteor platform based on Javascript will solve the problems of the connected web. I agree that you can build amazing things with Meteor, but I do not necessary agree that Javascript is the most productive language in which to do this. I think that Clojure and Clojurescript can be used to let you build Connected Clients much faster, and all without Javascript.
-
-But how can we say that Javascript is not the right language for this? Well, Javascript is very much like the early 8088 assembly languages of 40 years ago, where it can run in many places, but over time more and more high level languages were built on top of it, like C, C++, Basic, Java, etc. Javascript is going through exactly the same thing now and more and more languages are appearing on top of it. Like any challenged technology Javascript is evolving rapidly with ES6, to fight off any newcomers.
+https://yazz.com/app/homepage.html
 
 
 
+Benefits
+Build simple enterprise apps in minutes
+Easy to get started as you wire UI components together in a UI, like Visual Basic, setting properties and reacting to events such as button clicks
+Reuse via pre built components such as buttons, text boxes, and data access components to talk to Postgres, Mysql, or REST APIs
 
 
+Current Features
+Drag and drop UI interface
+Code business logic in Javascript
+Each app has a built in SQLite database
+Open source MIT license
+Can run in Docker, Kubernetes, or OpenShift, as a Snap package, or locally on Mac, Windows, Linux, Raspberry PI using NodeJS
+Can build Microservices
+All apps can be saved as a single .pilot file
+Apps can be saved as a single HTML file and sent by email (Even SQlite based apps)
+All code is stored as immuntable, and identified by a SHA256 hash
+The Yazz editor and output programs can work offline without internet connectivity
+Extra UI or server components can be build as plugins (as .pilot files)
+The Yazz extensible IDE allows you to build new ways of editing code. Currently a text editor and a Visual Basic style editor are included
 
-### So what is Clojure on Coils and who is it for?**
+
+Future Features
+An App Store so that Enterprise users and third party ISVs can discover, create, buy, and sell Yazz components and apps
+A VR/AR editor
+Paid for hosting options
+Support for Istio, Rancher, KNative, OpenWhisk, OpenFaas, AWS
+Machine Learning and vision components
+Enterprise connectivity via Red Hat, IBM, Salesforce, SAP, Oracle, Stripe, and other enterprise components
